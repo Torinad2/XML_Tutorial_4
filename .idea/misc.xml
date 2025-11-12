@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectResources">
+    <resource url="http://example.com/higheredtestprep/course/ns" location="$PROJECT_DIR$/course.xsd" />
+    <resource url="http://example.com/higheredtestprep/students/ns" location="$PROJECT_DIR$/studentsvb.xsd" />
+  </component>
+</project>

@@ -8,20 +8,22 @@
    Author: Nikita Baiborodov
    Date: 10/06/2025
 
-   Filename:         psat.xml
+   Filename:         psatstudents.xml
    Supporting Files: course.xsd, course.css, students.css, studentsvb.xsd
 -->
+<?xml-stylesheet type="text/css" href="students.css" ?>
+<?xml-stylesheet type="text/css" href="course.css" ?>
 
 <crs:course courseID="PSAT-080-5"
         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
         xmlns:crs="http://example.com/higheredtestprep/course/ns"
         xsi:schemaLocation="http://example.com/higheredtestprep/course/ns course.xsd">
 
-   <name>
-      <title>PSAT Mathematics Course</title>
-      <session>5</session>
-   </name>
-   <description>
+   <crs:name>
+      <crs:title>PSAT Mathematics Course</crs:title>
+      <crs:session>5</crs:session>
+   </crs:name>
+   <crs:description>
       This is a focused course for students who
       have previously taken the PSAT exam as a sophomore
       but did not receive a desired score on the mathematics 
@@ -31,50 +33,50 @@
       the original PSAT mathematics score compared to a
       course post-test, or a course pre-test compared to the
       subsequent PSAT mathematics score.
-   </description>
-   <instructor>
-      <firstName>Rachel</firstName>
-      <lastName>Polygoni</lastName>
-   </instructor>
+   </crs:description>
+   <crs:instructor>
+      <crs:firstName>Rachel</crs:firstName>
+      <crs:lastName>Polygoni</crs:lastName>
+   </crs:instructor>
 
    <stu:students xmlns:stu="http://example.com/higheredtestprep/students/ns"
-             xsi:schemaLocation="http://example.com/higheredtestprep/students/ns studentsvb.xsd">
+                 xsi:schemaLocation="http://example.com/higheredtestprep/students/ns studentsvb.xsd">
 
-      <student stuID="I8900-041" courseID="PSAT-080-5">
-         <lastName>Garcia</lastName>
-         <firstName>Georgianna</firstName>
-         <examDate>2017-10-17</examDate>
-         <pretest level="M">55</pretest>
-         <score>51</score>
-      </student>
+      <stu:student stuID="I8900-041" courseID="PSAT-080-5">
+         <stu:lastName>Garcia</stu:lastName>
+         <stu:firstName>Georgianna</stu:firstName>
+         <stu:examDate>2017-10-17</stu:examDate>
+         <stu:pretest level="M">55</stu:pretest>
+         <stu:score>51</stu:score>
+      </stu:student>
 
-      <student stuID="I7711-121" courseID="PSAT-080-5">
-         <lastName>Smith</lastName>
-         <firstName>Ryan</firstName>
-         <examDate>2017-10-17</examDate>
-         <pretest level="L">25</pretest>
-      </student>
+      <stu:student stuID="I7711-121" courseID="PSAT-080-5">
+         <stu:lastName>Smith</stu:lastName>
+         <stu:firstName>Ryan</stu:firstName>
+         <stu:examDate>2017-10-17</stu:examDate>
+         <stu:pretest level="L">25</stu:pretest>
+      </stu:student>
 
-      <student stuID="I7012-891" courseID="PSAT-080-5">
-         <lastName>Zheng</lastName>
-         <firstName>Paddy</firstName>
-         <examDate>2017-10-17</examDate>
-         <pretest level="H">65</pretest>
-      </student>
+      <stu:student stuID="I7012-891" courseID="PSAT-080-5">
+         <stu:lastName>Zheng</stu:lastName>
+         <stu:firstName>Paddy</stu:firstName>
+         <stu:examDate>2017-10-17</stu:examDate>
+         <stu:pretest level="H">65</stu:pretest>
+      </stu:student>
 
-      <student stuID="I8053-891" courseID="PSAT-080-5">
-         <lastName>Steinke</lastName>
-         <firstName>Devon</firstName>
-         <examDate>2017-10-22</examDate>
-         <pretest level="M">51</pretest>
-      </student>
+      <stu:student stuID="I8053-891" courseID="PSAT-080-5">
+         <stu:lastName>Steinke</stu:lastName>
+         <stu:firstName>Devon</stu:firstName>
+         <stu:examDate>2017-10-22</stu:examDate>
+         <stu:pretest level="M">51</stu:pretest>
+      </stu:student>
 
-      <student stuID="I8154-741" courseID="PSAT-080-5">
-         <lastName>Browne</lastName>
-         <firstName>Brenda</firstName>
-         <examDate>2017-10-22</examDate>
-         <pretest level="L">30</pretest>
-      </student>
+      <stu:student stuID="I8154-741" courseID="PSAT-080-5">
+         <stu:lastName>Browne</stu:lastName>
+         <stu:firstName>Brenda</stu:firstName>
+         <stu:examDate>2017-10-22</stu:examDate>
+         <stu:pretest level="L">30</stu:pretest>
+      </stu:student>
 
    </stu:students>
 

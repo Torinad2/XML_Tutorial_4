@@ -11,6 +11,7 @@
    This file contains styles used in the psatstudents.xml file.
 */
 
+@namespace "http://example.com/higheredtestprep/students/ns";
 
 students {
    display: block;
